@@ -1,1 +1,1 @@
-Welcome to the golang wiki!
+* [How-to-use-interfaces-in-Go](https://github.com/mattyou/golang/wiki/%5B-%E6%8E%A8%E8%8D%90-%5D-%E5%9C%A8Golang%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%8E%A5%E5%8F%A3How-to-use-interfaces-in-Go)
